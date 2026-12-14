@@ -1,0 +1,55 @@
+/* Center the page and give it a dark background. */
+body {
+    margin: 0;
+    padding: 40px 20px;
+    background: #102331;
+    color: #f3faff;
+    font-family: Arial, sans-serif;
+}
+
+main {
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Tilt the title downhill in the same direction as the snow. */
+h1 {
+    width: fit-content;
+    margin: 0 0 16px;
+    font-size: clamp(36px, 9vw, 96px);
+    font-weight: 900;
+    font-style: italic;
+    letter-spacing: -0.05em;
+    transform: rotate(3deg);
+    text-shadow: 3px 3px 0 #48758d;
+}
+
+p {
+    color: #c7dce8;
+    line-height: 1.5;
+}
+
+/* Frame the mountain drawing and let it shrink on smaller screens. */
+#scene {
+    display: block;
+    width: 100%;
+    height: auto;
+    margin: 24px 0 16px;
+    border-radius: 12px;
+}
+
+/* Use a warm color so the trigger stands out against the icy scene. */
+#trigger {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    background: #ffc56b;
+    color: #102331;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#trigger:hover {
+    background: #ffda9e;
+}

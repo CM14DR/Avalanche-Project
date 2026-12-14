@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Avalanche | The Dictionary Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main>
+        <h1>AVALANCHE</h1>
+        <p><em>noun</em> — A mass of snow that breaks loose and rushes down a slope.</p>
+
+        <svg id="scene" viewBox="0 0 800 360" width="100%"
+             role="img" aria-labelledby="scene-title">
+            <title id="scene-title">A fluffy snowcap on a steep mountain ridge</title>
+
+            <!-- Background: pale sky and two distant, snow-tipped mountains. -->
+            <rect width="800" height="360" fill="#dbeef7"/>
+            <polygon points="240,310 465,85 690,310" fill="#91aabd"/>
+            <polygon points="414,136 465,85 514,134 479,122 462,138 448,119"
+                     fill="#f4fbff"/>
+            <polygon points="460,320 675,135 800,245 800,320" fill="#adc2d0"/>
+            <polygon points="632,172 675,135 715,170 687,162 672,174 658,159"
+                     fill="#f4fbff"/>
+
+            <!-- Foreground peak: its right edge is the avalanche's route. -->
+            <path d="M 0 200 L 145 75 L 800 320 L 800 360 L 0 360 Z"
+                  fill="#7895aa"/>
+            <path d="M 145 75 L 800 320 L 800 360 L 530 360
+                     L 370 245 L 280 215 Z"
+                  fill="#a9c2d1"/>
+            <path d="M 145 75 L 800 320" fill="none"
+                  stroke="#eff9ff" stroke-width="6"/>
+
+            <!-- This fixed point puts the moving snow at the mountain peak. -->
+            <g transform="translate(145 75)">
+                <g id="snow">
+                    <!-- One scalloped outline makes the cap look fluffy. -->
+                    <path d="M -49 34
+                             Q -53 22 -42 15
+                             Q -45 1 -30 -4
+                             Q -29 -19 -13 -18
+                             Q -2 -33 13 -23
+                             Q 30 -28 35 -12
+                             Q 53 -15 57 0
+                             Q 75 0 78 14
+                             Q 94 15 96 28
+                             Q 91 37 77 29
+                             Q 68 34 56 22
+                             Q 44 27 33 14
+                             Q 20 18 10 6
+                             Q -1 9 -9 7
+                             Q -21 23 -31 20
+                             Q -41 35 -49 34 Z"
+                          fill="#ffffff" stroke="#b2ccdb" stroke-width="2"/>
+
+                    <!-- A soft blue crease gives the snow some depth. -->
+                    <path d="M -27 3 Q -16 -5 -7 2 Q 4 -8 15 0"
+                          fill="none" stroke="#dcecf5" stroke-width="4"
+                          stroke-linecap="round"/>
+                </g>
+
+                <!-- JavaScript draws the flying snowballs on this layer. -->
+                <g id="powder" fill="#ffffff" stroke="#abc8d9" stroke-width="1"/>
+            </g>
+        </svg>
+
+        <button id="trigger" type="button">Trigger avalanche</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
